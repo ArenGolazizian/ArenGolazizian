@@ -1,61 +1,28 @@
-<h1 align="center">Hi 👋, I'm Aren</h1>
-<h3 align="center">LLMs · Research-Driven · AI Engineering</h3>
-</h3>
+# Aren Golazizian
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arengolazizian&label=Profile%20views&color=0e75b6&style=flat" alt="arengolazizian" /> </p>
+I work on LLM post-training and reasoning. I'm an AI engineer at a startup and an M.Sc. student in
+Applied Statistics and Data Science at Yerevan State University, with a B.Sc. in Computer Science
+from Sharif University of Technology.
 
- ## My Projects
-### 🤖 Large Language Models (LLMs)
-- [Aivas: Your Local AI Voice Assistant](https://github.com/ArenGolazizian/Aivas)
-- [AI Tutor: Production ready RAG-based Educational Platform](https://github.com/ArenGolazizian/AI-Tutor)
-- [Interactive narrator: RAG-Enhanced Storytelling App](https://github.com/ArenGolazizian/alice-interactive-storytelling)
-  
-### 🧠 Generative Models
-- [Diffusion vs GANs](https://github.com/ArenGolazizian/Diffusion_vs_GANs)
-- [Diffusion-Based Sprite Generation: DDPM vs. DDIM](https://github.com/ArenGolazizian/DDPM-vs-DDIM-Sprites)
-- [Pix2Pix for Cityscapes: Segmented to Real-World Translation](https://github.com/ArenGolazizian/Pix2Pix-Cityscapes-Seg2Real)
-- [PixelCNN on MNIST: Autoregressive Image Generation](https://github.com/ArenGolazizian/PixelCNN-MNIST)
+## Featured project
 
+**[buglocal-grpo](https://github.com/ArenGolazizian/buglocal-grpo)**: GRPO post-training of Qwen3-4B
+to find the buggy line in a Python program from one failing test.
 
-### 📜 Natural Language Processing (NLP)
-- [Language Modeling: Transformers vs RNNs](https://github.com/ArenGolazizian/Persian-Language-Model)
-- [Text Classification with RNN & LSTM](https://github.com/ArenGolazizian/text-classification-rnn-lstm)
-- [Transformer from Scratch: Implementing "Attention Is All You Need"](https://github.com/ArenGolazizian/transformer-from-scratch)
-- [DistilNER: Fine-tuning DistilBERT for Named Entity Recognition](https://github.com/ArenGolazizian/distilbert-ner-conll2003)
+- Built a dataset of 1,119 execution-checked examples by joining labelled bugs to their original tests.
+- Accuracy on held-out exercises rose from 53.6% to 60.8%. It did not transfer to HumanEvalFix
+  (71.3% to 70.6%), and the write-up looks at why.
+- [Model on Hugging Face](https://huggingface.co/aren-golazizian/qwen3-4b-buglocal-grpo)
 
-<!-- ### 📈 Time Series Forecasting -->
-<!-- - [Informer for Time Series](https://github.com/ArenGolazizian/timeseries-Informer-Forecasting) -->
-<!-- - [TSMixer Forecasting](https://github.com/ArenGolazizian/timeseries-TSMixer-Forecasting) -->
+## Other work
 
-### 🎯 Supervised Learning
-- [Medical Image Segmentation with U-Net](https://github.com/ArenGolazizian/image-segmentation-unet)
-- [Traffic Prediction using GRU](https://github.com/ArenGolazizian/supervised-Traffic-GRU)
+- **[AI-Tutor](https://github.com/ArenGolazizian/AI-Tutor)**: question answering over course PDFs with
+  hybrid BM25 and embedding retrieval, a FastAPI backend and per-tenant quotas.
+- **[transformer-from-scratch](https://github.com/ArenGolazizian/transformer-from-scratch)**: the
+  encoder-decoder Transformer implemented in PyTorch.
 
-### 🔍 Unsupervised Learning
-- [SimCLR: Contrastive Representation Learning on STL-10](https://github.com/ArenGolazizian/SimCLR-Contrastive-Learning/tree/main)
+## Contact
 
-### 🕹️ Reinforcement Learning
-- [Deep Q-Network (DQN) on CartPole](https://github.com/ArenGolazizian/DQN-CartPole)
-
-
-## 🛠️ Tech Stack  
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-008080?style=flat&logo=matplotlib&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-
-## 🌎 Connect With Me
-📄 [Resume](https://flowcv.com/resume/0twau0kpwd) 
-📬 [Email](mailto:arenfamilgolaziz@gmail.com) 
-🔗 [LinkedIn](https://www.linkedin.com/in/aren-golazizian-33b3a0152)
-
+[aren.golazizyan@gmail.com](mailto:aren.golazizyan@gmail.com) ·
+[LinkedIn](https://www.linkedin.com/in/aren-golazizian-33b3a0152) ·
+[Hugging Face](https://huggingface.co/aren-golazizian)
