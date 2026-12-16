@@ -1,28 +1,20 @@
-# Aren Golazizian
+# Hi, I'm Aren
 
-I work on LLM post-training and reasoning. I'm an AI engineer at a startup and an M.Sc. student in
-Applied Statistics and Data Science at Yerevan State University, with a B.Sc. in Computer Science
-from Sharif University of Technology.
+I'm an AI engineer at a startup and an M.Sc. student in Applied Statistics and Data Science at Yerevan State University. I studied Computer Science at Sharif University of Technology.
+
+**My research interests are LLM post-training, reasoning and creativity:** how reinforcement learning changes what a model can do, whether the gains carry over to new problems, and whether models can produce ideas that are genuinely new.
 
 ## Featured project
 
-**[buglocal-grpo](https://github.com/ArenGolazizian/buglocal-grpo)**: GRPO post-training of Qwen3-4B
-to find the buggy line in a Python program from one failing test.
+**[buglocal-grpo](https://github.com/ArenGolazizian/buglocal-grpo)**: Can reinforcement learning teach a small language model to find the line that broke a program? I built a dataset of 1,119 checked examples and trained Qwen3-4B with GRPO. Accuracy on unseen exercises rose from 53.6% to 60.8%, but did not improve on a second benchmark. The [trained model](https://huggingface.co/aren-golazizian/qwen3-4b-buglocal-grpo) is on Hugging Face.
 
-- Built a dataset of 1,119 execution-checked examples by joining labelled bugs to their original tests.
-- Accuracy on held-out exercises rose from 53.6% to 60.8%. It did not transfer to HumanEvalFix
-  (71.3% to 70.6%), and the write-up looks at why.
-- [Model on Hugging Face](https://huggingface.co/aren-golazizian/qwen3-4b-buglocal-grpo)
+## Other projects
 
-## Other work
-
-- **[AI-Tutor](https://github.com/ArenGolazizian/AI-Tutor)**: question answering over course PDFs with
-  hybrid BM25 and embedding retrieval, a FastAPI backend and per-tenant quotas.
-- **[transformer-from-scratch](https://github.com/ArenGolazizian/transformer-from-scratch)**: the
-  encoder-decoder Transformer implemented in PyTorch.
+- **[AI-Tutor](https://github.com/ArenGolazizian/AI-Tutor)**: Ask your course PDFs a question and get back an explanation, practice problems or flashcards. It finds the right passages by combining keyword and embedding search.
+- **[transformer-from-scratch](https://github.com/ArenGolazizian/transformer-from-scratch)**: *Attention Is All You Need*, rebuilt piece by piece in PyTorch, from the attention heads to the causal mask.
+- **[DDPM-vs-DDIM-Sprites](https://github.com/ArenGolazizian/DDPM-vs-DDIM-Sprites)**: Pixel-art sprites generated from pure noise. One diffusion model, two ways to sample from it: one random, one deterministic.
+- **[SimCLR-Contrastive-Learning](https://github.com/ArenGolazizian/SimCLR-Contrastive-Learning)**: How much can a network learn from images without a single label? I pretrain it on unlabelled photos, then test what it learned with a simple linear classifier.
 
 ## Contact
 
-[aren.golazizyan@gmail.com](mailto:aren.golazizyan@gmail.com) ·
-[LinkedIn](https://www.linkedin.com/in/aren-golazizian-33b3a0152) ·
-[Hugging Face](https://huggingface.co/aren-golazizian)
+[Email](mailto:aren.golazizyan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aren-golazizian-33b3a0152) · [Hugging Face](https://huggingface.co/aren-golazizian)
